@@ -50,7 +50,7 @@ minecraft_version=1.21.11
 loader_version=0.18.4
 fabric_api_version=0.141.1+1.21.11
 
-mod_version=0.1.0
+mod_version=0.2.0
 maven_group=dev.zyrex
 archives_base_name=zyrex-client
 
