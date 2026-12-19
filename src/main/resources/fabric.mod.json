@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "zyrex",
+  "version": "${version}",
+  "name": "Zyrex Client",
+  "description": "A Fabric client-side starter mod for Minecraft 1.21.11.",
+  "authors": ["Zyrex"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.zyrex.client.ZyrexClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
